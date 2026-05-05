@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<!--
+Lab 16: Number Input Validation
+Objective: Validate numeric input.
+
+Instructions:
+1. Add age field.
+2. Check if numeric and valid range.
+-->
+
+<form method="get" action="">
+ Age: <input type="number" name="age">
+ <input type="submit">
+</form>
+
+<?php
+if(isset($_GET["age"])) {
+
+$age = $_GET["age"];
+
+if(empty($age)) {
+ echo "Age is required";
+} 
+elseif (!is_numeric($age)) {
+ echo "Numbers only";
+}
+elseif($age < 1 || $age > 120) {
+ echo "Invalid age";
+} else {
+ $name = htmlspecialchars($_GET['age']);
+ echo "You're " . $name;
+}
+
+}
+
+?>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<!--
+Lab 3: Multiple Inputs
+Objective: Handle multiple form fields.
+
+Instructions:
+1.Add fields:
+  - Name
+  - Email
+2. Display both values after submission.
+-->
+
+<form method="get" action="">
+ Name: <input type="text" name="name">
+ Email: <input type="text" name="email">
+ <input type="submit">
+</form>
+
+<?php
+if(isset($_GET['name'])) {
+ echo "Hello, " . $_GET['name'] . "<br>"; 
+ echo "Your email is " . $_GET['email'];
+}
+?>
+
+</body>
+</html>

@@ -30,8 +30,8 @@ elseif (!is_numeric($age)) {
 elseif($age < 1 || $age > 120) {
  echo "Invalid age";
 } else {
- $name = htmlspecialchars($_GET['age']);
- echo "You're " . $name;
+ $age = htmlspecialchars($_GET['age']);
+ echo "You're " . $age;
 }
 
 }
